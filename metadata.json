@@ -1,0 +1,6 @@
+{
+  "name": "Dubbed Movies",
+  "description": "A website for free Hindi dubbed movies and anime.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
